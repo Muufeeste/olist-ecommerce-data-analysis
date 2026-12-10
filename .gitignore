@@ -1,0 +1,19 @@
+# Raw datasets
+olist_*.csv
+product_category_name_translation.csv
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Environment
+.env
+
+# IDE
+.vscode/
+.idea/
